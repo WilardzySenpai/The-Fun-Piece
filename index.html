@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Fun Piece Realm Mods & Packs</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__glow"></div>
+      <nav class="hero__nav">
+        <span class="hero__logo">The Fun Piece</span>
+        <div class="hero__tags">
+          <span>Bedrock Realm</span>
+          <span>Mods + UI</span>
+          <span>Happy Vibes</span>
+        </div>
+      </nav>
+      <div class="hero__content">
+        <h1>Welcome to The Fun Piece!</h1>
+        <p>
+          Grab your pickaxe and explore the realm’s active add-ons, bosses,
+          quests, and the shiny UI packs lighting up every adventure.
+        </p>
+        <div class="hero__actions">
+          <button class="pixel-button" data-filter="all">Show Everything</button>
+          <button class="pixel-button" data-filter="mods">Only Mods</button>
+          <button class="pixel-button" data-filter="ui">UI & Textures</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="controls">
+        <div class="controls__left">
+          <label for="search">Search the realm stash</label>
+          <div class="controls__search">
+            <input id="search" type="search" placeholder="Try “Bosses” or “JF Addons”" />
+            <span class="search-badge">⌕</span>
+          </div>
+        </div>
+        <div class="controls__right">
+          <label for="mood">Realm Mood</label>
+          <input id="mood" type="range" min="1" max="5" value="4" />
+          <span id="moodLabel" class="mood-label">Epic & Cozy</span>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat-card">
+          <h3 id="modsCount">0</h3>
+          <p>Enabled Mods</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="uiCount">0</h3>
+          <p>UI & Texture Packs</p>
+        </div>
+        <div class="stat-card">
+          <h3>100%</h3>
+          <p>Adventure Ready</p>
+        </div>
+      </section>
+
+      <section class="grid" id="modGrid" aria-live="polite"></section>
+
+      <section class="callout">
+        <div>
+          <h2>Realm Tip Jar</h2>
+          <p>
+            Click any card to pin it to your favorites. Mix bosses, structures,
+            and quality-of-life mods to build the perfect party playlist.
+          </p>
+        </div>
+        <div class="favorites" id="favorites">
+          <h3>Favorites (0)</h3>
+          <ul></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Crafted with joy for The Fun Piece realm ✨</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
